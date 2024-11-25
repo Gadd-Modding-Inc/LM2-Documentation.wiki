@@ -1,6 +1,5 @@
-# Data Files
 Data files are split into blocks defined in the `.dict` file.
-These chunks have individual purposes, that means, some contain chunk headers, others chunk data, etc.
+These blocks have individual purposes, as in, some contain chunk headers, others chunk data, etc.
 
 ## Chunk Header
 |Name      |Size|Info|
@@ -10,12 +9,12 @@ These chunks have individual purposes, that means, some contain chunk headers, o
 |Size      |4   |The size of this chunk.
 |Offset    |4   |The offset of this chunk.
 
-**NOTE:** `Size` becomes `Child Count` and `Offset` becomes `Child Start Index` if the flag `Has Children` is `true`.
+**Note:** `Size` becomes `Child Count` and `Offset` becomes `Child Start Index` if the flag `Has Children` is `true`.
 
-### Chunk Header Flags
+## Chunk Header Flags
 |Name        |Position|Size|Info|
 |---         |---     |--- |---
 |Has Parent  |0       |1   |If this chunk has a parent.
 |Alignment   |1       |10  |The alignment of the chunk data in the file.
-|Block Index |12      |3   |The block indices index of the block to parse the chunk data from.
+|Block Index |12      |3   |An index to the block indices. The block index is used to get the block where the chunk data is in.
 |Has Children|15      |1   |If this chunk has children.

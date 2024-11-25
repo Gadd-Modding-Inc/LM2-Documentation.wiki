@@ -1,4 +1,3 @@
-# Dictionary Files
 |Name                     |Size|Info|
 |---                      |---|---
 |Identifier               |4  |Always 0xA9F32458 (LE)
