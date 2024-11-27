@@ -1,7 +1,7 @@
-Data files are split into blocks defined in the `.dict` file.
+Data files are split into blocks defined in the [dictionary file](https://github.com/Gadd-Modding-Inc/LM2-Documentation/wiki/Dictionary-Files).
 These blocks have individual purposes, as in, some contain chunk headers, others chunk data, etc.
 
-## Chunk Header
+# Chunk Header
 |Name      |Size|Info|
 |---       |--- |---
 |Chunk Type|2   |The type of chunk this is.

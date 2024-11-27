@@ -1,3 +1,6 @@
+Dictionary files are the core parts of LM2/LM2HD's files that contain information about the contents of the [data files](https://github.com/Gadd-Modding-Inc/LM2-Documentation/wiki/Data-Files).
+
+# File Structure
 |Name                     |Size|Info|
 |---                      |---|---
 |Identifier               |4  |Always 0xA9F32458 (LE)
@@ -24,7 +27,7 @@
 ## File Table Infos
 |Name         |Size|Info|
 |---          |--- |---
-|Chunk Count  |2   |The amount of files in this table.
+|Chunk Count  |2   |The amount of chunks in this table.
 |Table Index  |2   |The block index where the chunk headers are.
 
 ## Data Blocks
