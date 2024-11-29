@@ -46,4 +46,4 @@ public static uint StringToHash(string name, bool caseSensitive) {
     return (uint)hash;
 }
 ```
-Function by KillzXGaming.
+Modified version of KillzXGaming's hashing function, by VTXG.
