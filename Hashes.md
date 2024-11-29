@@ -30,16 +30,14 @@ Because of the way hashes work, it is impossible to convert a hash to a string w
 
 However, we can convert a string into a hash using this C# function:
 ```cs
-public static uint StringToHash(string name, bool caseSensitive, Encoding? encoding = null) {
-    encoding ??= Encoding.Default;
-
-    var data = encoding.GetBytes(name);
+public static uint StringToHash(string name, bool caseSensitive) {
+    var data = name.AsSpan(); // Returns a ReadOnlySpan<char>
     int hash = -1;
 
     for (int i = 0; i < data.Length; i++) {
         int c = data[i];
 
-        if (caseSensitive && ((c - 65) & 0xFFFFFFFF) <= 0x19)
+        if (!caseSensitive && ((c - 65) & 0xFFFFFFFF) <= 0x19)
             c |= 0x20;
 
         hash = (int)((hash * 33 + c) & 0xFFFFFFFF);
