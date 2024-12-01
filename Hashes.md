@@ -23,7 +23,7 @@ To get the string offset of a hash, you can use this formula:<br>
 4 is the size of the `Hash Count` value, and 8 is the size of the `Hash Header`.
 
 ## Plaintext Dump
-A CSV dump of this file can be found [here](https://cdn.discordapp.com/attachments/1311344682923589672/1311344683196088411/BundleHashID.csv?ex=67488468&is=674732e8&hm=43882ce3913139c633acb128b2dc4a1fc26af457c56a57a59cdbe29edb5ede21&).
+A CSV dump of this file can be found [here](https://raw.githubusercontent.com/Gadd-Modding-Inc/LM2-Documentation/refs/heads/main/BundleHashID.csv).
 
 # Converting
 Because of the way hashes work, it is impossible to convert a hash to a string without bruteforcing or looking up the hash in `BundleHashID.bin`.
