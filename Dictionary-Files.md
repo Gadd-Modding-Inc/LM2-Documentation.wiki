@@ -1,4 +1,5 @@
-Dictionary files are the core parts of LM2/LM2HD's files that contain information about the contents of the [data files](https://github.com/Gadd-Modding-Inc/LM2-Documentation/wiki/Data-Files).
+Dictionary files are the core parts of LM2/LM2HD's files that contain information about the contents of the [data files](https://github.com/Gadd-Modding-Inc/LM2-Documentation/wiki/Data-Files). <br>
+A pattern file can be found [here](https://github.com/Gadd-Modding-Inc/LM2-Documentation/blob/main/Assets/Dictionary.hexpat).
 
 # File Structure
 |Name                     |Size|Info|

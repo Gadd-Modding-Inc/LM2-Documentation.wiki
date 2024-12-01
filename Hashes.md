@@ -23,7 +23,7 @@ To get the string offset of a hash, you can use this formula:<br>
 4 is the size of the `Hash Count` value, and 8 is the size of the `Hash Header`.
 
 ## Plaintext Dump
-A CSV dump of this file can be found [here](https://raw.githubusercontent.com/Gadd-Modding-Inc/LM2-Documentation/refs/heads/main/BundleHashID.csv).
+A CSV dump of this file can be found [here](https://raw.githubusercontent.com/Gadd-Modding-Inc/LM2-Documentation/main/Assets/BundleHashID.csv).
 
 # Converting
 Because of the way hashes work, it is impossible to convert a hash to a string without bruteforcing or looking up the hash in `BundleHashID.bin`.
